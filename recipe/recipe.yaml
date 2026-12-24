@@ -1,6 +1,6 @@
 context:
   name: apache-airflow-providers-slack
-  version: "9.11.1"
+  version: "9.11.2"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/apache_airflow_providers_slack-${{ version }}.tar.gz
-  sha256: 8c538d38241b8950aeee94c1074549f76a9c275a5648c0a1422080e96465056e
+  sha256: 167866af14a8cfe9bde0ab3f453ccab236f61143ffbba77b9976cd6a9f2aaa92
 
 build:
   noarch: python
